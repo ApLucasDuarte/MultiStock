@@ -1,0 +1,89 @@
+
+.navbar {
+  width: 250px;
+  min-height: 100vh;
+  background-color: var(--color-primary);
+  color: var(--color-surface);
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 8px 28px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.navbar-logo {
+  width: 42px;
+  height: 42px;
+  background-color: var(--color-background);
+  color: var(--color-primary);
+  border-radius: var(--radius-medium);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar-brand h2 {
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.navbar-brand span {
+  display: block;
+  margin-top: 4px;
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: var(--color-primary-soft);
+}
+
+.navbar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 30px;
+}
+
+.navbar-section-title {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: var(--color-primary-soft);
+  margin: 0 10px 12px;
+}
+
+.navbar-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: var(--radius-small);
+  color: var(--color-surface);
+  font-size: 14px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.navbar-link:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.navbar-link.active {
+  background-color: var(--color-background);
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.navbar-footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+  padding: 16px 12px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 14px;
+}

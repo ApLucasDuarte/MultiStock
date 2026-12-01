@@ -5,17 +5,22 @@ import ProductsDetails from "../pages/ProductDetails";
 import Channels from "../pages/Channels";
 import Movements from "../pages/Movements";
 import NotFound from "../pages/NotFound";
+import MainLayout from "../layouts/MainLayout";
 
 function AppRoutes (){
     return (
-        <Routes>
+       <Routes>
+
+       <Route element={<MainLayout/>}>
             <Route path="/" element ={<Dashboard />}/>
             <Route path="/products" element ={<Products/>}/>
             <Route path="/products/:id" element={<ProductsDetails/>}/>
             <Route path="/channels" element={<Channels/>}/>
             <Route path="/movements" element={<Movements/>}/>
+        </Route>
+    
             <Route path="*" element={<NotFound/>}/>
-        </Routes>
+       </Routes>
     )
 }
 
