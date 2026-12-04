@@ -1,6 +1,14 @@
+import PageHeader from "../components/PageHeader/PageHeader"
+
 function Dashboard() {
   return (
-    <h1>Você está no Dashboard</h1>
+    <div>
+      <PageHeader
+      title="Dashboard"
+      description="Veja seu Dashboard"
+      >
+      </PageHeader>
+    </div>
   )
 }
 
