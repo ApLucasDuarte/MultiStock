@@ -3,6 +3,7 @@ import PageHeader from "../components/PageHeader/PageHeader"
 import StatCard from "../components/StatCard/StatCard"
 import './Dashboard.css'
 import StatusBadge from "../components/StatusBadge/StatusBadge"
+import FeedbackAlert from "../components/FeedbackAlert/FeedbackAlert"
 
 function Dashboard() {
   return (
@@ -33,6 +34,34 @@ function Dashboard() {
         <StatusBadge label="Sem estoque" variant="danger" />
         <StatusBadge label="Inativo" />
       </div>
+
+
+      <div className="dashboard-alerts">
+        <FeedbackAlert
+          type="success"
+          title="Produto cadastrado!"
+          message="O produto foi adicionado ao catálogo."
+        />
+
+        <FeedbackAlert
+          type="error"
+          title="Erro ao salvar"
+          message="Não foi possível concluir o cadastro."
+        />
+
+        <FeedbackAlert
+          type="warning"
+          title="Estoque baixo"
+          message="Um produto atingiu seu limite mínimo."
+        />
+
+        <FeedbackAlert
+          type="info"
+          title="Nenhum produto encontrado"
+          message="Tente pesquisar utilizando outro nome."
+        />
+      </div>
+
     </div>
   )
 }
