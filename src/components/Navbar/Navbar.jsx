@@ -92,10 +92,10 @@ function Navbar(){
           })}
         </nav>
 
-        <div className="navbar-footer">
+        {/* <div className="navbar-footer">
           <CircleHelp size={20} />
           <span>Ajuda</span>
-        </div>
+        </div> */}
       </aside>
     </>
   )

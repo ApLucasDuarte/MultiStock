@@ -1,0 +1,362 @@
+[
+  {
+    "id": "mov-001",
+    "productId": "prod-001",
+    "type": "entry",
+    "quantityChange": 20,
+    "date": "2026-11-20T09:00:00",
+    "note": "Reposição de mercadoria",
+    "saleId": null
+  },
+  {
+    "id": "mov-002",
+    "productId": "prod-001",
+    "type": "exit",
+    "quantityChange": -2,
+    "date": "2026-12-01T14:30:00",
+    "note": "Venda realizada pela Shopee",
+    "saleId": "sale-001"
+  },
+  {
+    "id": "mov-003",
+    "productId": "prod-001",
+    "type": "adjustment",
+    "quantityChange": -1,
+    "date": "2026-12-02T16:00:00",
+    "note": "Correção de inventário",
+    "saleId": null
+  },
+  {
+    "id": "mov-004",
+    "productId": "prod-019",
+    "type": "entry",
+    "quantityChange": 40,
+    "date": "2026-11-12T12:30:00",
+    "note": "Chegada de novo lote",
+    "saleId": null
+  },
+  {
+    "id": "mov-005",
+    "productId": "prod-018",
+    "type": "entry",
+    "quantityChange": 50,
+    "date": "2026-11-15T13:45:00",
+    "note": "Compra de fornecedor",
+    "saleId": null
+  },
+  {
+    "id": "mov-006",
+    "productId": "prod-015",
+    "type": "exit",
+    "quantityChange": -3,
+    "date": "2026-11-16T09:25:00",
+    "note": "Venda realizada pela WhatsApp",
+    "saleId": "sale-003"
+  },
+  {
+    "id": "mov-007",
+    "productId": "prod-003",
+    "type": "entry",
+    "quantityChange": 25,
+    "date": "2026-11-17T10:15:00",
+    "note": "Reposição de mercadoria",
+    "saleId": null
+  },
+  {
+    "id": "mov-008",
+    "productId": "prod-011",
+    "type": "entry",
+    "quantityChange": 10,
+    "date": "2026-11-18T08:45:00",
+    "note": "Compra de fornecedor",
+    "saleId": null
+  },
+  {
+    "id": "mov-009",
+    "productId": "prod-007",
+    "type": "entry",
+    "quantityChange": 25,
+    "date": "2026-11-18T10:00:00",
+    "note": "Reposição de mercadoria",
+    "saleId": null
+  },
+  {
+    "id": "mov-010",
+    "productId": "prod-008",
+    "type": "entry",
+    "quantityChange": 10,
+    "date": "2026-11-18T10:30:00",
+    "note": "Reposição de mercadoria",
+    "saleId": null
+  },
+  {
+    "id": "mov-011",
+    "productId": "prod-007",
+    "type": "exit",
+    "quantityChange": -1,
+    "date": "2026-11-20T14:10:00",
+    "note": "Venda realizada pela Shopee",
+    "saleId": "sale-016"
+  },
+  {
+    "id": "mov-012",
+    "productId": "prod-013",
+    "type": "entry",
+    "quantityChange": 15,
+    "date": "2026-11-21T12:15:00",
+    "note": "Reposição de mercadoria",
+    "saleId": null
+  },
+  {
+    "id": "mov-013",
+    "productId": "prod-015",
+    "type": "exit",
+    "quantityChange": -1,
+    "date": "2026-11-21T15:00:00",
+    "note": "Venda realizada pela Loja física",
+    "saleId": "sale-021"
+  },
+  {
+    "id": "mov-014",
+    "productId": "prod-019",
+    "type": "exit",
+    "quantityChange": -2,
+    "date": "2026-11-21T16:05:00",
+    "note": "Venda realizada pela Loja física",
+    "saleId": "sale-022"
+  },
+  {
+    "id": "mov-015",
+    "productId": "prod-007",
+    "type": "exit",
+    "quantityChange": -3,
+    "date": "2026-11-21T19:35:00",
+    "note": "Venda realizada pela Shopee",
+    "saleId": "sale-023"
+  },
+  {
+    "id": "mov-016",
+    "productId": "prod-010",
+    "type": "entry",
+    "quantityChange": 25,
+    "date": "2026-11-23T17:00:00",
+    "note": "Compra de fornecedor",
+    "saleId": null
+  },
+  {
+    "id": "mov-017",
+    "productId": "prod-005",
+    "type": "exit",
+    "quantityChange": -1,
+    "date": "2026-11-24T08:00:00",
+    "note": "Venda realizada pela Shopee",
+    "saleId": "sale-028"
+  },
+  {
+    "id": "mov-018",
+    "productId": "prod-004",
+    "type": "exit",
+    "quantityChange": -1,
+    "date": "2026-11-24T16:35:00",
+    "note": "Venda realizada pela Instagram",
+    "saleId": "sale-030"
+  },
+  {
+    "id": "mov-019",
+    "productId": "prod-005",
+    "type": "exit",
+    "quantityChange": -3,
+    "date": "2026-11-24T19:45:00",
+    "note": "Venda realizada pela Shopee",
+    "saleId": "sale-031"
+  },
+  {
+    "id": "mov-020",
+    "productId": "prod-005",
+    "type": "entry",
+    "quantityChange": 50,
+    "date": "2026-11-25T11:15:00",
+    "note": "Chegada de novo lote",
+    "saleId": null
+  },
+  {
+    "id": "mov-021",
+    "productId": "prod-013",
+    "type": "adjustment",
+    "quantityChange": -1,
+    "date": "2026-11-28T10:30:00",
+    "note": "Correção de inventário",
+    "saleId": null
+  },
+  {
+    "id": "mov-022",
+    "productId": "prod-017",
+    "type": "exit",
+    "quantityChange": -1,
+    "date": "2026-11-28T12:35:00",
+    "note": "Venda realizada pela Shopee",
+    "saleId": "sale-032"
+  },
+  {
+    "id": "mov-023",
+    "productId": "prod-004",
+    "type": "adjustment",
+    "quantityChange": -1,
+    "date": "2026-11-28T15:30:00",
+    "note": "Item extraviado",
+    "saleId": null
+  },
+  {
+    "id": "mov-024",
+    "productId": "prod-006",
+    "type": "entry",
+    "quantityChange": 40,
+    "date": "2026-11-29T14:30:00",
+    "note": "Reposição de estoque baixo",
+    "saleId": null
+  },
+  {
+    "id": "mov-025",
+    "productId": "prod-015",
+    "type": "entry",
+    "quantityChange": 20,
+    "date": "2026-12-01T11:45:00",
+    "note": "Reposição de estoque baixo",
+    "saleId": null
+  },
+  {
+    "id": "mov-026",
+    "productId": "prod-011",
+    "type": "adjustment",
+    "quantityChange": 1,
+    "date": "2026-12-01T15:15:00",
+    "note": "Devolução reintegrada ao estoque",
+    "saleId": null
+  },
+  {
+    "id": "mov-027",
+    "productId": "prod-017",
+    "type": "entry",
+    "quantityChange": 10,
+    "date": "2026-12-01T16:30:00",
+    "note": "Reposição de mercadoria",
+    "saleId": null
+  },
+  {
+    "id": "mov-028",
+    "productId": "prod-001",
+    "type": "exit",
+    "quantityChange": -3,
+    "date": "2026-12-02T12:40:00",
+    "note": "Venda realizada pela Shopee",
+    "saleId": "sale-033"
+  },
+  {
+    "id": "mov-029",
+    "productId": "prod-013",
+    "type": "exit",
+    "quantityChange": -3,
+    "date": "2026-12-02T13:20:00",
+    "note": "Venda realizada pela Instagram",
+    "saleId": "sale-034"
+  },
+  {
+    "id": "mov-030",
+    "productId": "prod-006",
+    "type": "exit",
+    "quantityChange": -1,
+    "date": "2026-12-03T09:00:00",
+    "note": "Venda realizada pela Mercado Livre",
+    "saleId": "sale-036"
+  },
+  {
+    "id": "mov-031",
+    "productId": "prod-017",
+    "type": "exit",
+    "quantityChange": -1,
+    "date": "2026-12-03T10:20:00",
+    "note": "Venda realizada pela Outros",
+    "saleId": "sale-037"
+  },
+  {
+    "id": "mov-032",
+    "productId": "prod-019",
+    "type": "exit",
+    "quantityChange": -2,
+    "date": "2026-12-03T18:55:00",
+    "note": "Venda realizada pela WhatsApp",
+    "saleId": "sale-038"
+  },
+  {
+    "id": "mov-033",
+    "productId": "prod-015",
+    "type": "exit",
+    "quantityChange": -3,
+    "date": "2026-12-03T19:15:00",
+    "note": "Venda realizada pela WhatsApp",
+    "saleId": "sale-039"
+  },
+  {
+    "id": "mov-034",
+    "productId": "prod-010",
+    "type": "exit",
+    "quantityChange": -2,
+    "date": "2026-12-03T20:55:00",
+    "note": "Venda realizada pela Loja física",
+    "saleId": "sale-040"
+  },
+  {
+    "id": "mov-035",
+    "productId": "prod-015",
+    "type": "adjustment",
+    "quantityChange": -2,
+    "date": "2026-12-04T13:45:00",
+    "note": "Produto danificado",
+    "saleId": null
+  },
+  {
+    "id": "mov-036",
+    "productId": "prod-006",
+    "type": "exit",
+    "quantityChange": -1,
+    "date": "2026-12-04T17:35:00",
+    "note": "Venda realizada pela Amazon",
+    "saleId": "sale-042"
+  },
+  {
+    "id": "mov-037",
+    "productId": "prod-012",
+    "type": "adjustment",
+    "quantityChange": 1,
+    "date": "2026-12-05T11:15:00",
+    "note": "Contagem de estoque",
+    "saleId": null
+  },
+  {
+    "id": "mov-038",
+    "productId": "prod-005",
+    "type": "exit",
+    "quantityChange": -2,
+    "date": "2026-12-07T14:25:00",
+    "note": "Venda realizada pela Mercado Livre",
+    "saleId": "sale-047"
+  },
+  {
+    "id": "mov-039",
+    "productId": "prod-002",
+    "type": "exit",
+    "quantityChange": -1,
+    "date": "2026-12-07T14:45:00",
+    "note": "Venda realizada pela Shopee",
+    "saleId": "sale-048"
+  },
+  {
+    "id": "mov-040",
+    "productId": "prod-014",
+    "type": "exit",
+    "quantityChange": -2,
+    "date": "2026-12-07T18:25:00",
+    "note": "Venda realizada pela Amazon",
+    "saleId": "sale-050"
+  }
+]

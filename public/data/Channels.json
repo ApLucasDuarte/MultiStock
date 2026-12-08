@@ -1,0 +1,37 @@
+[
+  {
+    "id": "chan-001",
+    "name": "Shopee",
+    "isActive": true
+  },
+  {
+    "id": "chan-002",
+    "name": "Mercado Livre",
+    "isActive": true
+  },
+  {
+    "id": "chan-003",
+    "name": "Instagram",
+    "isActive": true
+  },
+  {
+    "id": "chan-004",
+    "name": "WhatsApp",
+    "isActive": true
+  },
+  {
+    "id": "chan-005",
+    "name": "Loja física",
+    "isActive": true
+  },
+  {
+    "id": "chan-006",
+    "name": "Amazon",
+    "isActive": true
+  },
+  {
+    "id": "chan-007",
+    "name": "Outros",
+    "isActive": true
+  }
+]

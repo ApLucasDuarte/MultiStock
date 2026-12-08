@@ -1,0 +1,567 @@
+[
+  {
+    "id": "prod-001",
+    "name": "Camiseta Básica Preta",
+    "description": "Camiseta básica de algodão",
+    "category": "Vestuário",
+    "costPrice": 25.0,
+    "salePrice": 49.9,
+    "quantity": 35,
+    "minStock": 10,
+    "createdAt": "2026-11-15",
+    "isActive": true,
+    "channels": [
+      {
+        "channelId": "chan-001",
+        "listingStatus": "active",
+        "listingId": "SHO-12345"
+      },
+      {
+        "channelId": "chan-002",
+        "listingStatus": "paused",
+        "listingId": "ML-67890"
+      }
+    ]
+  },
+  {
+    "id": "prod-002",
+    "name": "Camiseta Básica Branca",
+    "description": "Camiseta básica de algodão penteado, gola redonda",
+    "category": "Vestuário",
+    "costPrice": 24.0,
+    "salePrice": 47.9,
+    "quantity": 8,
+    "minStock": 10,
+    "createdAt": "2026-10-20",
+    "isActive": true,
+    "channels": [
+      {
+        "channelId": "chan-001",
+        "listingStatus": "active",
+        "listingId": "SHO-93810"
+      },
+      {
+        "channelId": "chan-002",
+        "listingStatus": "active",
+        "listingId": "ML-24592"
+      },
+      {
+        "channelId": "chan-003",
+        "listingStatus": "active",
+        "listingId": "IG-13278"
+      }
+    ]
+  },
+  {
+    "id": "prod-003",
+    "name": "Calça Jeans Slim",
+    "description": "Calça jeans masculina com elastano e corte slim",
+    "category": "Vestuário",
+    "costPrice": 70.0,
+    "salePrice": 149.9,
+    "quantity": 18,
+    "minStock": 6,
+    "createdAt": "2026-10-05",
+    "isActive": true,
+    "channels": [
+      {
+        "channelId": "chan-001",
+        "listingStatus": "active",
+        "listingId": "SHO-46048"
+      },
+      {
+        "channelId": "chan-002",
+        "listingStatus": "active",
+        "listingId": "ML-42098"
+      },
+      {
+        "channelId": "chan-005",
+        "listingStatus": "active",
+        "listingId": "LF-39256"
+      }
+    ]
+  },
+  {
+    "id": "prod-004",
+    "name": "Vestido Floral Midi",
+    "description": "Vestido midi estampado em viscose",
+    "category": "Vestuário",
+    "costPrice": 55.0,
+    "salePrice": 119.9,
+    "quantity": 0,
+    "minStock": 5,
+    "createdAt": "2026-10-12",
+    "isActive": true,
+    "channels": [
+      {
+        "channelId": "chan-001",
+        "listingStatus": "active",
+        "listingId": "SHO-28289"
+      },
+      {
+        "channelId": "chan-003",
+        "listingStatus": "active",
+        "listingId": "IG-23434"
+      }
+    ]
+  },
+  {
+    "id": "prod-005",
+    "name": "Moletom Canguru Cinza",
+    "description": "Moletom com capuz e bolso frontal",
+    "category": "Vestuário",
+    "costPrice": 62.0,
+    "salePrice": 139.9,
+    "quantity": 14,
+    "minStock": 5,
+    "createdAt": "2026-10-18",
+    "isActive": true,
+    "channels": [
+      {
+        "channelId": "chan-001",
+        "listingStatus": "active",
+        "listingId": "SHO-98696"
+      },
+      {
+        "channelId": "chan-002",
+        "listingStatus": "active",
+        "listingId": "ML-81482"
+      },
+      {
+        "channelId": "chan-005",
+        "listingStatus": "active",
+        "listingId": "LF-21395"
+      }
+    ]
+  },
+  {
+    "id": "prod-006",
+    "name": "Jaqueta Corta-Vento",
+    "description": "Jaqueta leve e impermeável com capuz",
+    "category": "Vestuário",
+    "costPrice": 85.0,
+    "salePrice": 189.9,
+    "quantity": 3,
+    "minStock": 5,
+    "createdAt": "2026-10-25",
+    "isActive": true,
+    "channels": [
+      {
+        "channelId": "chan-002",
+        "listingStatus": "active",
+        "listingId": "ML-87397"
+      },
+      {
+        "channelId": "chan-006",
+        "listingStatus": "active",
+        "listingId": "AMZ-65302"
+      }
+    ]
+  },
+  {
+    "id": "prod-007",
+    "name": "Bermuda Sarja",
+    "description": "Bermuda masculina de sarja com bolsos laterais",
+    "category": "Vestuário",
+    "costPrice": 38.0,
+    "salePrice": 79.9,
+    "quantity": 22,
+    "minStock": 8,
+    "createdAt": "2026-11-02",
+    "isActive": true,
+    "channels": [
+      {
+        "channelId": "chan-001",
+        "listingStatus": "active",
+        "listingId": "SHO-14165"
+      },
+      {
+        "channelId": "chan-005",
+        "listingStatus": "active",
+        "listingId": "LF-13905"
+      }
+    ]
+  },
+  {
+    "id": "prod-008",
+    "name": "Meia Cano Médio (par)",
+    "description": "Meia de algodão, cano médio, tamanho único",
+    "category": "Acessórios",
+    "costPrice": 4.0,
+    "salePrice": 12.9,
+    "quantity": 120,
+    "minStock": 40,
+    "createdAt": "2026-10-01",
+    "isActive": true,
+    "channels": [
+      {
+        "channelId": "chan-001",
+        "listingStatus": "active",
+        "listingId": "SHO-22280"
+      },
+      {
+        "channelId": "chan-002",
+        "listingStatus": "active",
+        "listingId": "ML-38657"
+      },
+      {
+        "channelId": "chan-004",
+        "listingStatus": "active",
+        "listingId": "WA-40495"
+      },
+      {
+        "channelId": "chan-005",
+        "listingStatus": "active",
+        "listingId": "LF-76237"
+      },
+      {
+        "channelId": "chan-007",
+        "listingStatus": "active",
+        "listingId": "OUT-88907"
+      }
+    ]
+  },
+  {
+    "id": "prod-009",
+    "name": "Tênis Casual Branco",
+    "description": "Tênis casual em couro sintético com solado de borracha",
+    "category": "Calçados",
+    "costPrice": 95.0,
+    "salePrice": 199.9,
+    "quantity": 12,
+    "minStock": 5,
+    "createdAt": "2026-10-08",
+    "isActive": true,
+    "channels": [
+      {
+        "channelId": "chan-001",
+        "listingStatus": "active",
+        "listingId": "SHO-13478"
+      },
+      {
+        "channelId": "chan-002",
+        "listingStatus": "active",
+        "listingId": "ML-83563"
+      },
+      {
+        "channelId": "chan-005",
+        "listingStatus": "active",
+        "listingId": "LF-36062"
+      },
+      {
+        "channelId": "chan-006",
+        "listingStatus": "active",
+        "listingId": "AMZ-95181"
+      }
+    ]
+  },
+  {
+    "id": "prod-010",
+    "name": "Chinelo Slide Preto",
+    "description": "Chinelo slide com palmilha anatômica",
+    "category": "Calçados",
+    "costPrice": 14.0,
+    "salePrice": 39.9,
+    "quantity": 60,
+    "minStock": 20,
+    "createdAt": "2026-10-10",
+    "isActive": true,
+    "channels": [
+      {
+        "channelId": "chan-001",
+        "listingStatus": "active",
+        "listingId": "SHO-81426"
+      },
+      {
+        "channelId": "chan-002",
+        "listingStatus": "active",
+        "listingId": "ML-64987"
+      },
+      {
+        "channelId": "chan-005",
+        "listingStatus": "active",
+        "listingId": "LF-38893"
+      }
+    ]
+  },
+  {
+    "id": "prod-011",
+    "name": "Sandália Rasteira",
+    "description": "Sandália feminina rasteira com tiras ajustáveis",
+    "category": "Calçados",
+    "costPrice": 30.0,
+    "salePrice": 69.9,
+    "quantity": 0,
+    "minStock": 6,
+    "createdAt": "2026-10-15",
+    "isActive": true,
+    "channels": [
+      {
+        "channelId": "chan-003",
+        "listingStatus": "active",
+        "listingId": "IG-68878"
+      },
+      {
+        "channelId": "chan-005",
+        "listingStatus": "active",
+        "listingId": "LF-87236"
+      },
+      {
+        "channelId": "chan-002",
+        "listingStatus": "paused",
+        "listingId": "ML-46463"
+      }
+    ]
+  },
+  {
+    "id": "prod-012",
+    "name": "Bota Cano Curto",
+    "description": "Bota de couro sintético cano curto (coleção de inverno)",
+    "category": "Calçados",
+    "costPrice": 110.0,
+    "salePrice": 229.9,
+    "quantity": 4,
+    "minStock": 4,
+    "createdAt": "2026-09-20",
+    "isActive": false,
+    "channels": [
+      {
+        "channelId": "chan-002",
+        "listingStatus": "paused",
+        "listingId": "ML-10851"
+      },
+      {
+        "channelId": "chan-005",
+        "listingStatus": "paused",
+        "listingId": "LF-30926"
+      }
+    ]
+  },
+  {
+    "id": "prod-013",
+    "name": "Boné Aba Curva",
+    "description": "Boné ajustável com fecho traseiro",
+    "category": "Acessórios",
+    "costPrice": 18.0,
+    "salePrice": 44.9,
+    "quantity": 27,
+    "minStock": 10,
+    "createdAt": "2026-10-22",
+    "isActive": true,
+    "channels": [
+      {
+        "channelId": "chan-001",
+        "listingStatus": "active",
+        "listingId": "SHO-65392"
+      },
+      {
+        "channelId": "chan-003",
+        "listingStatus": "active",
+        "listingId": "IG-54597"
+      },
+      {
+        "channelId": "chan-005",
+        "listingStatus": "active",
+        "listingId": "LF-46421"
+      }
+    ]
+  },
+  {
+    "id": "prod-014",
+    "name": "Mochila Urbana 20L",
+    "description": "Mochila com compartimento para notebook",
+    "category": "Acessórios",
+    "costPrice": 48.0,
+    "salePrice": 109.9,
+    "quantity": 9,
+    "minStock": 5,
+    "createdAt": "2026-10-28",
+    "isActive": true,
+    "channels": [
+      {
+        "channelId": "chan-001",
+        "listingStatus": "active",
+        "listingId": "SHO-30379"
+      },
+      {
+        "channelId": "chan-002",
+        "listingStatus": "active",
+        "listingId": "ML-38221"
+      },
+      {
+        "channelId": "chan-006",
+        "listingStatus": "active",
+        "listingId": "AMZ-54118"
+      }
+    ]
+  },
+  {
+    "id": "prod-015",
+    "name": "Cinto de Couro",
+    "description": "Cinto de couro legítimo com fivela metálica",
+    "category": "Acessórios",
+    "costPrice": 22.0,
+    "salePrice": 59.9,
+    "quantity": 2,
+    "minStock": 6,
+    "createdAt": "2026-11-05",
+    "isActive": true,
+    "channels": [
+      {
+        "channelId": "chan-004",
+        "listingStatus": "active",
+        "listingId": "WA-23396"
+      },
+      {
+        "channelId": "chan-005",
+        "listingStatus": "active",
+        "listingId": "LF-22156"
+      }
+    ]
+  },
+  {
+    "id": "prod-016",
+    "name": "Carteira Slim",
+    "description": "Carteira compacta com porta-cartões",
+    "category": "Acessórios",
+    "costPrice": 16.0,
+    "salePrice": 49.9,
+    "quantity": 0,
+    "minStock": 8,
+    "createdAt": "2026-09-30",
+    "isActive": false,
+    "channels": [
+      {
+        "channelId": "chan-001",
+        "listingStatus": "paused",
+        "listingId": "SHO-59797"
+      },
+      {
+        "channelId": "chan-002",
+        "listingStatus": "paused",
+        "listingId": "ML-22676"
+      }
+    ]
+  },
+  {
+    "id": "prod-017",
+    "name": "Garrafa Térmica 500ml",
+    "description": "Garrafa de aço inox que mantém a temperatura por até 12h",
+    "category": "Casa",
+    "costPrice": 20.0,
+    "salePrice": 59.9,
+    "quantity": 40,
+    "minStock": 12,
+    "createdAt": "2026-11-08",
+    "isActive": true,
+    "channels": [
+      {
+        "channelId": "chan-001",
+        "listingStatus": "active",
+        "listingId": "SHO-57052"
+      },
+      {
+        "channelId": "chan-002",
+        "listingStatus": "active",
+        "listingId": "ML-55082"
+      },
+      {
+        "channelId": "chan-005",
+        "listingStatus": "active",
+        "listingId": "LF-89131"
+      },
+      {
+        "channelId": "chan-006",
+        "listingStatus": "active",
+        "listingId": "AMZ-44671"
+      },
+      {
+        "channelId": "chan-007",
+        "listingStatus": "active",
+        "listingId": "OUT-15695"
+      }
+    ]
+  },
+  {
+    "id": "prod-018",
+    "name": "Caneca Cerâmica Personalizada",
+    "description": "Caneca de 325ml com impressão personalizada",
+    "category": "Casa",
+    "costPrice": 9.0,
+    "salePrice": 29.9,
+    "quantity": 75,
+    "minStock": 20,
+    "createdAt": "2026-11-10",
+    "isActive": true,
+    "channels": [
+      {
+        "channelId": "chan-001",
+        "listingStatus": "active",
+        "listingId": "SHO-70217"
+      },
+      {
+        "channelId": "chan-003",
+        "listingStatus": "active",
+        "listingId": "IG-80284"
+      },
+      {
+        "channelId": "chan-004",
+        "listingStatus": "active",
+        "listingId": "WA-26361"
+      }
+    ]
+  },
+  {
+    "id": "prod-019",
+    "name": "Vela Aromática Lavanda",
+    "description": "Vela em pote de vidro com aroma de lavanda",
+    "category": "Casa",
+    "costPrice": 12.0,
+    "salePrice": 34.9,
+    "quantity": 6,
+    "minStock": 10,
+    "createdAt": "2026-11-12",
+    "isActive": true,
+    "channels": [
+      {
+        "channelId": "chan-003",
+        "listingStatus": "active",
+        "listingId": "IG-59615"
+      },
+      {
+        "channelId": "chan-004",
+        "listingStatus": "active",
+        "listingId": "WA-20328"
+      },
+      {
+        "channelId": "chan-005",
+        "listingStatus": "active",
+        "listingId": "LF-82357"
+      }
+    ]
+  },
+  {
+    "id": "prod-020",
+    "name": "Kit Organizador de Gavetas",
+    "description": "Kit com 6 organizadores modulares (item descontinuado)",
+    "category": "Casa",
+    "costPrice": 17.0,
+    "salePrice": 44.9,
+    "quantity": 30,
+    "minStock": 10,
+    "createdAt": "2026-09-15",
+    "isActive": false,
+    "channels": [
+      {
+        "channelId": "chan-001",
+        "listingStatus": "paused",
+        "listingId": "SHO-48427"
+      },
+      {
+        "channelId": "chan-005",
+        "listingStatus": "paused",
+        "listingId": "LF-92397"
+      }
+    ]
+  }
+]
