@@ -1,0 +1,43 @@
+.table-container {
+    overflow-x: auto;
+}
+
+table{ 
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+}
+
+table thead{
+    background-color: var(--color-background);
+}
+
+table th{
+    padding: 16px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    border-bottom: 1px solid var(--color-border);
+}
+
+table td{
+    padding: 16px;
+    color: var(--color-text);
+    border-bottom: 1px solid var(--color-border);
+    font-size: 14px;
+}
+
+table tbody tr:hover {
+    background-color: var(--color-background);
+}
+
+.empty-message {
+    text-align: center;
+    padding: 32px;
+    color: var(--color-text-secondary);
+}
+
+table tbody tr:hover{
+  background-color: rgba(255, 255, 255, 0.664);
+}

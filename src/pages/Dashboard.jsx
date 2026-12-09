@@ -4,8 +4,33 @@ import StatCard from "../components/StatCard/StatCard"
 import './Dashboard.css'
 import StatusBadge from "../components/StatusBadge/StatusBadge"
 import FeedbackAlert from "../components/FeedbackAlert/FeedbackAlert"
+import { useEffect, useState } from "react"
+import { getProducts } from "../services/productService"
+import Table from '../components/Table/table'
 
 function Dashboard() {
+  const [products, setProducts] = useState([]);
+  
+  useEffect (() => {
+    async function loadProducts(){
+      try{
+        const data = await getProducts()
+        setProducts(data)
+      } catch(error){
+        console.error('Erro ao carregar produtos: ', error)
+      }
+    }
+
+    loadProducts()
+   },[])
+ 
+   const columns =[
+    {key:'name', label:'Produto'},
+    {key:'category', label: 'categoria'},
+    {key:'quantity' , label: 'Estoque'},
+    {key:'salePrice' , label: 'Preço de venda'},
+  ]
+
   return (
     <div className="dashboard">
       <PageHeader
@@ -16,7 +41,7 @@ function Dashboard() {
       <section className="dashboard-cards">
         <StatCard
         title="Ttoal de produtos"
-        value=" 21"
+        value= {products.length}
         icon={Package}
         description="Produtos cadastrados"
         />
@@ -42,6 +67,13 @@ function Dashboard() {
         description="Reabastecer"
         />
 
+      </section>
+      <section>
+        <Table
+        columns={columns}
+        data={products}
+        emptyMessage="Nada!"
+        />
       </section>
 
     </div>
