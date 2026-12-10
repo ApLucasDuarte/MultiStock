@@ -6,10 +6,17 @@ import StatusBadge from "../components/StatusBadge/StatusBadge"
 import FeedbackAlert from "../components/FeedbackAlert/FeedbackAlert"
 import { useEffect, useState } from "react"
 import { getProducts } from "../services/productService"
+import {getSales} from "../services/saleService"
 import Table from '../components/Table/table'
 
 function Dashboard() {
   const [products, setProducts] = useState([]);
+  const[sales,setSales] = useState([]);
+  const totalStock = products.reduce((total, item) => total+item.quantity, 0);
+  const lowStock = products.filter((item) => 
+    {
+     return item.quantity <= item.minStock && item.quantity > 0
+    })
   
   useEffect (() => {
     async function loadProducts(){
@@ -20,10 +27,21 @@ function Dashboard() {
         console.error('Erro ao carregar produtos: ', error)
       }
     }
-
     loadProducts()
    },[])
- 
+   
+  useEffect(()=> {
+    async function loadSales(){
+      try{
+        const data = await getSales()
+        setSales(data)
+      } catch(error){
+        console.error('Erro ao carregar as vendas: ', error)
+      }
+    }
+    loadSales()
+  }, [])
+
    const columns =[
     {key:'name', label:'Produto'},
     {key:'category', label: 'categoria'},
@@ -48,21 +66,21 @@ function Dashboard() {
         
         <StatCard
         title="Unidades em estoque"
-        value="458"
+        value= {totalStock}
         icon={Boxes}
         description="Unidades disponíveis"
         />
 
         <StatCard
         title="Vendas"
-        value="82"
+        value={sales.length}
         icon={ShoppingCart}
         description="Vendas realizadas"
         />
 
         <StatCard
         title="Estoque baixo"
-        value="4"
+        value= {lowStock.length}
         icon={AlertTriangle}
         description="Reabastecer"
         />
@@ -71,11 +89,10 @@ function Dashboard() {
       <section>
         <Table
         columns={columns}
-        data={products}
+        data={lowStock}
         emptyMessage="Nada!"
         />
       </section>
-
     </div>
   )
 }
