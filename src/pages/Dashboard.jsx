@@ -7,16 +7,30 @@ import FeedbackAlert from "../components/FeedbackAlert/FeedbackAlert"
 import { useEffect, useState } from "react"
 import { getProducts } from "../services/productService"
 import {getSales} from "../services/saleService"
+import {getChannels} from "../services/channelService"
 import Table from '../components/Table/table'
 
 function Dashboard() {
   const [products, setProducts] = useState([]);
-  const[sales,setSales] = useState([]);
+  const [sales, setSales] = useState([]);
+  const [channels, setChannels] = useState([]);
+
+  //Total de produtos
   const totalStock = products.reduce((total, item) => total+item.quantity, 0);
+  //Produtos com o estoque baixo
   const lowStock = products.filter((item) => 
     {
      return item.quantity <= item.minStock && item.quantity > 0
     })
+  //Quantidade de vendas por Canal
+  const channelTotal = channels.map((channel) => {
+    const total = sales.filter((sale) => sale.channelId === channel.id).length;
+    return {
+      id: channel.id,
+      name: channel.name,
+      total
+    }
+  })
   
   useEffect (() => {
     async function loadProducts(){
@@ -41,6 +55,19 @@ function Dashboard() {
     }
     loadSales()
   }, [])
+
+  useEffect (() =>{
+    async function loadChannels() {
+      try{
+        const data = await getChannels()
+        setChannels(data)
+      } catch(error){
+        console.error('Erro ao carregar Canais: ', error)
+      }
+    }
+    loadChannels()
+  },[])
+
 
    const columns =[
     {key:'name', label:'Produto'},
@@ -86,11 +113,12 @@ function Dashboard() {
         />
 
       </section>
-      <section>
+      <section className="dashboard-section">
+        <h2>Produtos que estão com o estoque baixo</h2>
         <Table
         columns={columns}
         data={lowStock}
-        emptyMessage="Nada!"
+        emptyMessage="Todos os produtos estão com estoque disponível!"
         />
       </section>
     </div>
