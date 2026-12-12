@@ -8,7 +8,7 @@ import { useEffect, useState } from "react"
 import { getProducts } from "../services/productService"
 import {getSales} from "../services/saleService"
 import {getChannels} from "../services/channelService"
-import Table from '../components/Table/table'
+import Table from '../components/Table/Table'
 
 function Dashboard() {
   const [products, setProducts] = useState([]);
@@ -85,7 +85,7 @@ function Dashboard() {
       </PageHeader>
       <section className="dashboard-cards">
         <StatCard
-        title="Ttoal de produtos"
+        title="Total de produtos"
         value= {products.length}
         icon={Package}
         description="Produtos cadastrados"

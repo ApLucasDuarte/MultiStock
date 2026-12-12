@@ -1,4 +1,4 @@
-import './table.css'
+import './Table.css'
 
 export default function Table({columns, data, emptyMessage ="Nenhum item encontrado", onRowClick}){
     return(

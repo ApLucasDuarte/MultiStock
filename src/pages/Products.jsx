@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom"
 import PageHeader from "../components/PageHeader/PageHeader"
 import SearchBar from "../components/SearchBar/SearchBar"
 import { getProducts } from "../services/productService"
-import Table from '../components/Table/table'
+import Table from '../components/Table/Table'
 import StatusBadge from "../components/StatusBadge/StatusBadge"
 
 function Products() {
