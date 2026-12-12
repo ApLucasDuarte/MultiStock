@@ -37,3 +37,17 @@
   border-radius: var(--radius-large);
   padding: 24px;
 }
+
+.movements-filters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.movements-filters select {
+  padding: 8px 12px;
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
