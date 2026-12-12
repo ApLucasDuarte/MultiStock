@@ -1,6 +1,20 @@
 import './StatusBadge.css'
 
-function StatusBadge({label, variant ='secondary'}){
+function StatusBadge({quantity, minStock}){
+    let variant;
+    let label;
+
+    if(quantity === 0){
+        label = 'Sem estoque'
+        variant = 'danger'
+    } else if (quantity <= minStock){
+        label = 'Estoque baixo'
+        variant = 'warning'
+    } else {
+        label = 'Normal'
+        variant = 'success'
+    }
+
     return(
         <span className={`status-badge status-badge-${variant}`}>
             {label}

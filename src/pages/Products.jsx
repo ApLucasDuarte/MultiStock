@@ -1,12 +1,19 @@
 import { useState, useEffect } from "react"
+import { useNavigate } from "react-router-dom"
 import PageHeader from "../components/PageHeader/PageHeader"
 import SearchBar from "../components/SearchBar/SearchBar"
 import { getProducts } from "../services/productService"
 import Table from '../components/Table/table'
+import StatusBadge from "../components/StatusBadge/StatusBadge"
 
 function Products() {
   const[search, setSearch] = useState('')
   const [products, setProducts] = useState([]);
+  const navigate = useNavigate();
+
+  const filteredProducts = products.filter((product) =>
+    product.name.toLowerCase().includes(search.toLowerCase())
+  )
 
   useEffect (() => {
     async function loadProducts(){
@@ -25,7 +32,12 @@ function Products() {
   { key: 'category', label: 'Categoria' },
   { key: 'salePrice', label: 'Preço de venda' },
   { key: 'quantity', label: 'Estoque' },
-  { key: 'status', label: 'Situação' },
+  { key: 'status', label: 'Situação', render:(product) => (
+    <StatusBadge 
+      quantity={product.quantity}
+      minStock={product.minStock}
+    />
+  ) },
   ]
 
   return (
@@ -44,7 +56,8 @@ function Products() {
         <h2>Produtos cadastrados</h2>
         <Table
         columns={columns}
-        data={products}
+        data={filteredProducts}
+        onRowClick={(product)=> navigate(`/products/${product.id}`)}
         emptyMessage="Sem produtos cadastrados!"
         />
       </section>

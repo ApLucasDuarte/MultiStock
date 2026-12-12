@@ -42,3 +42,7 @@ table tbody tr:hover {
 table tbody tr:hover{
   background-color: rgba(37, 35, 35, 0.507);
 }
+
+table tbody tr{
+    cursor: pointer;
+}

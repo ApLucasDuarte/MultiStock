@@ -1,6 +1,6 @@
 import './table.css'
 
-export default function Table({columns, data, emptyMessage ="Nenhum item encontrado"}){
+export default function Table({columns, data, emptyMessage ="Nenhum item encontrado", onRowClick}){
     return(
     <div className='table-container'>
         <table>
@@ -24,10 +24,13 @@ export default function Table({columns, data, emptyMessage ="Nenhum item encontr
                     </tr>
                 ):(
                  data.map((item) => (
-                    <tr key={item.id}>
+                    <tr key={item.id} onClick={() => onRowClick?.(item)}>
                         {columns.map((column) => (
                             <td key={`${item.id}-${column.key}`}>
-                                {item[column.key]}
+                                {column.render
+                                    ? column.render(item)
+                                    : item[column.key]
+                                }
                             </td>
                         ))}
                     </tr>
