@@ -9,7 +9,7 @@ function FeedbackAlert({type='info', title, message, children}){
         info: Info,
     }
 
-    const Icon= alertIcons[type || Info]
+    const Icon= alertIcons[type] || Info
     
     return (
         <div className={`feedback-alert feedback-alert-${type}`}>

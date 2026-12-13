@@ -5,6 +5,7 @@ import PageHeader from "../components/PageHeader/PageHeader"
 import './Dashboard.css'
 import Table from '../components/Table/Table'
 import SearchBar from "../components/SearchBar/SearchBar"
+import FeedbackAlert from "../components/FeedbackAlert/FeedbackAlert"
 
 function Movements() {
   const [movements, setMovements] = useState([]);
@@ -12,6 +13,7 @@ function Movements() {
   const [loading, setLoading] = useState(true);
   const [search, setSearch] = useState('');
   const [typeFilter, setTypeFilter] = useState('all')
+  const [error, setError]= useState(false)
 
   useEffect(()=>{
     async function loadData(){
@@ -24,6 +26,7 @@ function Movements() {
         setProducts(productsData)
       } catch (error) {
         console.error('Erro ao carregar movimentações: ', error)
+        setError(true)
       } finally {
         setLoading(false)
       }
@@ -92,8 +95,15 @@ function Movements() {
       </section>
 
       <section className="dashboard-section">
-        {loading ? (<p>Carregando movimentações ...</p>)
-        :( <Table
+        {loading ? (
+          <p>Carregando movimentações ...</p>
+         ) : error ? (
+          <FeedbackAlert
+            type ="error"
+            title = "Erro ao carregar movimentações"
+            message ="Não foi possível carregar os dados."
+          />
+         ) : ( <Table
           columns={columns}
           data={filteredRows}
           emptyMessage ="Nenhuma movimentação registrada."
