@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react"
-import { useNavigate } from "react-router-dom"
+import { useLocation, useNavigate } from "react-router-dom"
 import PageHeader from "../components/PageHeader/PageHeader"
 import SearchBar from "../components/SearchBar/SearchBar"
 import { getProducts } from "../services/productService"
@@ -13,7 +13,7 @@ function Products() {
   const navigate = useNavigate();
   const [error, setError]= useState(false);
   const [loading, setLoading] = useState(true);
-
+  const location = useLocation();
 
   const filteredProducts = products.filter((product) =>
     product.name.toLowerCase().includes(search.toLowerCase())
@@ -74,7 +74,10 @@ function Products() {
         <Table
         columns={columns}
         data={filteredProducts}
-        onRowClick={(product)=> navigate(`/products/${product.id}`)}
+        onRowClick={(product)=> 
+          navigate(`/products/${product.id}`,
+            {state: {from: location.pathname}}
+          )}
         emptyMessage="Sem produtos cadastrados!"
         />
       )}

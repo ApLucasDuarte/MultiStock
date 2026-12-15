@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useNavigate, useParams } from "react-router-dom";
+import { useNavigate, useParams, useLocation } from "react-router-dom";
 import { getProducts } from "../services/productService";
 import StatusBadge from "../components/StatusBadge/StatusBadge";
 
@@ -8,6 +8,7 @@ function ProductsDetails() {
   const navigate = useNavigate();
   const[product,setProduct] = useState(null);
   const[loading, setLoading] = useState(true);
+  const location = useLocation();
 
   useEffect(() => {
     async function loadProduct() {
@@ -34,7 +35,7 @@ function ProductsDetails() {
   return (
     <div>
       <h2>Produto não encontrado</h2>
-      <button onClick={() => navigate('/products')}>Voltar para produtos</button>
+      <button onClick={() => navigate( location.state?.from ||'/products')}>Voltar para produtos</button>
     </div>
   )}
 
