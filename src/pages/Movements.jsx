@@ -12,8 +12,8 @@ function Movements() {
   const [products, setProducts] = useState([]);
   const [loading, setLoading] = useState(true);
   const [search, setSearch] = useState('');
-  const [typeFilter, setTypeFilter] = useState('all')
-  const [error, setError]= useState(false)
+  const [typeFilter, setTypeFilter] = useState('all');
+  const [error, setError]= useState(false);
 
   useEffect(()=>{
     async function loadData(){
@@ -22,6 +22,7 @@ function Movements() {
           getMovements(),
           getProducts(),
         ])
+        //throw new Error('Erro de teste')
         setMovements(movementsData)
         setProducts(productsData)
       } catch (error) {

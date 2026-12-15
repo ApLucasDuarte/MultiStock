@@ -5,11 +5,15 @@ import SearchBar from "../components/SearchBar/SearchBar"
 import { getProducts } from "../services/productService"
 import Table from '../components/Table/Table'
 import StatusBadge from "../components/StatusBadge/StatusBadge"
+import FeedbackAlert from "../components/FeedbackAlert/FeedbackAlert"
 
 function Products() {
   const[search, setSearch] = useState('')
   const [products, setProducts] = useState([]);
   const navigate = useNavigate();
+  const [error, setError]= useState(false);
+  const [loading, setLoading] = useState(true);
+
 
   const filteredProducts = products.filter((product) =>
     product.name.toLowerCase().includes(search.toLowerCase())
@@ -20,8 +24,12 @@ function Products() {
       try{
         const data = await getProducts()
         setProducts(data)
+        //throw new Error('Erro de teste')
       } catch(error){
         console.error('Erro ao carregar produtos: ', error)
+        setError(true)
+      } finally {
+        setLoading(false)
       }
     }
     loadProducts()
@@ -54,12 +62,22 @@ function Products() {
 
       <section className="dashboard-section">
         <h2>Produtos cadastrados</h2>
+        {loading ? (
+          <p>Carregando produtos...</p>
+        ) : error ? (
+          <FeedbackAlert
+          type = "error"
+          title = "Error ao carregar produtos"
+          message = "Não foi possível carregar os dados."
+          />
+        ) :(
         <Table
         columns={columns}
         data={filteredProducts}
         onRowClick={(product)=> navigate(`/products/${product.id}`)}
         emptyMessage="Sem produtos cadastrados!"
         />
+      )}
       </section>
 
     </div>
