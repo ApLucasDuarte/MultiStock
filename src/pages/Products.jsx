@@ -38,7 +38,8 @@ function Products() {
   const columns = [
   { key: 'name', label: 'Produto' },
   { key: 'category', label: 'Categoria' },
-  { key: 'salePrice', label: 'Preço de venda' },
+  { key: 'salePrice', label: 'Preço de venda', render: (product) => 
+    `R$ ${(product.salePrice).toFixed(2)}`},
   { key: 'quantity', label: 'Estoque' },
   { key: 'status', label: 'Situação', render:(product) => (
     <StatusBadge 
@@ -51,7 +52,7 @@ function Products() {
   return (
     <div>
       <PageHeader
-      title="Protutos"
+      title="Produtos"
       description="Gerencie seu catálogo de produtos"
       />
       <SearchBar

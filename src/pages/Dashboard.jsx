@@ -73,7 +73,8 @@ function Dashboard() {
     {key:'name', label:'Produto'},
     {key:'category', label: 'categoria'},
     {key:'quantity' , label: 'Estoque'},
-    {key:'salePrice' , label: 'Preço de venda'},
+    {key:'salePrice' , label: 'Preço de venda', render: (product) => 
+    `R$ ${(product.salePrice).toFixed(2)}`},
   ]
 
   return (
