@@ -6,11 +6,13 @@ import {getChannels} from "../services/channelService"
 import { useState, useEffect } from "react"
 import { getProducts } from "../services/productService"
 import Table from '../components/Table/Table'
+import { getSales } from "../services/saleService"
 
 function Channels() {
   
   const [channels, setChannels] = useState([]);
   const [products, setProducts] = useState([]);
+  const [sales, setSales] = useState([]);
 
   useEffect (() => {
     async function loadProducts(){
@@ -36,18 +38,36 @@ function Channels() {
       loadChannels()
     },[])
 
+    useEffect(() => {
+      async function loadSales() {
+        try {
+          const data = await getSales()
+          setSales(data)
+        } catch(error){
+          console.error('Erro ao carregar vendas: ', error)
+        }
+        }
+        loadSales()
+    },[])
+
     const columns =[
     {key:'name', label:'Canais'},
     {key:'productCount', label: 'Quantidade de Produtos'},
+    {key: 'soldCount', label: 'Produtos vendidos'}
   ]
  
   function countProductsByChannel(channelId) {
   return products.filter((product) => product.channels?.some((channel) => channel.channelId === channelId)).length
   }
 
+  function countSoldByChannel(channelId) {
+    return sales.filter((sale) => sale.channelId === channelId).reduce((total, sale) => total+ sale.quantity, 0)
+  }
+
   const channelRows = channels.map((channel) => ({
     ...channel,
    productCount: countProductsByChannel(channel.id),
+   soldCount: countSoldByChannel(channel.id),
   }))
 
   return (

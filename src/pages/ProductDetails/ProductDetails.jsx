@@ -37,7 +37,7 @@ function ProductsDetails() {
 
   const associatedChannels = product?.channels?.map((association) => {
     const channel = channels.find(
-      (item) => item.id === association.channelID
+      (item) => item.id === association.channelId
     )
     return {
       ...channel,
@@ -106,7 +106,32 @@ function ProductsDetails() {
       </section>
       <section className="product-details-card">
         <h2>Canais de Venda</h2>
+            {associatedChannels.length === 0 ? (
+                <p className="product-channels-empty">
+                  Este produto ainda não está associado a nenhum canal.
+                </p>
+              ) : (
+                <div className="product-channels-list">
+                  {associatedChannels.map((channel) => {
+                    
+                    return (
+                      <div className="product-channel-item" key={channel.id}>
+                        <div className="product-channel-info">
+                          <strong>{channel.name}</strong>
+                        </div>
 
+                        <span className={`product-channel-status status-${channel.listingStatus}`}>
+                          {channel.listingStatus === 'active'
+                            ? 'Ativo'
+                            : channel.listingStatus === 'paused'
+                            ? 'Pausado'
+                            : 'Inativo'}
+                        </span>
+                      </div>
+                    )
+                  })}
+                </div>
+              )}
       </section>
     </div>
   )
