@@ -1,14 +1,14 @@
 import { AlertTriangle, Boxes, Package, ShoppingCart } from "lucide-react"
-import PageHeader from "../components/PageHeader/PageHeader"
-import StatCard from "../components/StatCard/StatCard"
+import PageHeader from "../../components/PageHeader/PageHeader"
+import StatCard from "../../components/StatCard/StatCard"
 import './Dashboard.css'
-import StatusBadge from "../components/StatusBadge/StatusBadge"
-import FeedbackAlert from "../components/FeedbackAlert/FeedbackAlert"
+import StatusBadge from "../../components/StatusBadge/StatusBadge"
+import FeedbackAlert from "../../components/FeedbackAlert/FeedbackAlert"
 import { useEffect, useState } from "react"
-import { getProducts } from "../services/productService"
-import {getSales} from "../services/saleService"
-import {getChannels} from "../services/channelService"
-import Table from '../components/Table/Table'
+import { getProducts } from "../../services/productService"
+import {getSales} from "../../services/saleService"
+import {getChannels} from "../../services/channelService"
+import Table from '../../components/Table/Table'
 
 function Dashboard() {
   const [products, setProducts] = useState([]);

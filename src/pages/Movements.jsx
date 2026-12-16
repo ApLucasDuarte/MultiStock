@@ -2,7 +2,7 @@ import { useEffect, useState } from "react"
 import {getMovements } from "../services/movementService"
 import { getProducts } from "../services/productService" 
 import PageHeader from "../components/PageHeader/PageHeader"
-import './Dashboard.css'
+import './Dashboard/Dashboard.css'
 import Table from '../components/Table/Table'
 import SearchBar from "../components/SearchBar/SearchBar"
 import FeedbackAlert from "../components/FeedbackAlert/FeedbackAlert"

@@ -1,6 +1,6 @@
 import PageHeader from "../components/PageHeader/PageHeader"
 import StatCard from "../components/StatCard/StatCard"
-import './Dashboard.css'
+import './Dashboard/Dashboard.css'
 import { Store } from "lucide-react"
 import {getChannels} from "../services/channelService"
 import { useState, useEffect } from "react"

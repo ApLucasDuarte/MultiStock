@@ -1,25 +1,31 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useParams, useLocation } from "react-router-dom";
-import { getProducts } from "../services/productService";
-import StatusBadge from "../components/StatusBadge/StatusBadge";
+import { getProducts } from "../../services/productService";
+import StatusBadge from "../../components/StatusBadge/StatusBadge";
 import './ProductDetails.css';
 import { ArrowLeft } from "lucide-react";
+import { getChannels } from "../../services/channelService";
 
 function ProductsDetails() {
   const {id} =useParams();
   const navigate = useNavigate();
   const[product,setProduct] = useState(null);
+  const [channels, setChannels] = useState([]);
   const[loading, setLoading] = useState(true);
   const location = useLocation();
 
   useEffect(() => {
     async function loadProduct() {
       try {
-        const data = await getProducts()
-        const selectedProduct = data.find(
+        const [productData, channelsData] = await Promise.all([
+          getProducts(),
+          getChannels()
+        ])
+        const selectedProduct = productData.find(
           (item) => String(item.id) === id
         )
         setProduct(selectedProduct || null)
+        setChannels(channelsData)
       } catch (error) {
         console.error('Erro ao carregar produto:', error)
       } finally {
@@ -29,6 +35,15 @@ function ProductsDetails() {
     loadProduct()
   }, [id])
 
+  const associatedChannels = product?.channels?.map((association) => {
+    const channel = channels.find(
+      (item) => item.id === association.channelID
+    )
+    return {
+      ...channel,
+      listingStatus: association.listingStatus
+    }
+  }).filter((channel) => channel.id) || []
 
   if(loading){
     return (
@@ -42,7 +57,7 @@ function ProductsDetails() {
     <div className="product-details-not-found">
       <h2>Produto não encontrado</h2>
       <button className="product-details-back"
-      onClick={() => navigate(location.state?.from ||'/products')}>Voltar para produtos</button>
+      onClick={() => navigate(location.state?.from ||'/products')}> <ArrowLeft size={14}/> Voltar para produtos</button>
     </div>
   )}
 
@@ -50,7 +65,7 @@ function ProductsDetails() {
     <div className="product-details-page">
       <button className="product-details-back"
       onClick={()=> navigate(location.state?.from ||'/products')}>
-        Voltar para produtos
+       <ArrowLeft size={14}/> Voltar para produtos
       </button>
     
       <section className="product-details-header">
@@ -88,6 +103,10 @@ function ProductsDetails() {
             <strong>{product.minStock} unidades</strong>
           </div>
         </div>
+      </section>
+      <section className="product-details-card">
+        <h2>Canais de Venda</h2>
+
       </section>
     </div>
   )

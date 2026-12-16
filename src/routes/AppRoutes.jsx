@@ -1,7 +1,7 @@
 import { Route, Routes } from "react-router-dom";
-import Dashboard from "../pages/Dashboard";
+import Dashboard from "../pages/Dashboard/Dashboard";
 import Products from "../pages/Products";
-import ProductsDetails from "../pages/ProductDetails";
+import ProductsDetails from "../pages/ProductDetails/ProductDetails";
 import Channels from "../pages/Channels";
 import Movements from "../pages/Movements";
 import NotFound from "../pages/NotFound";
