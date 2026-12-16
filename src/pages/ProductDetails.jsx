@@ -2,6 +2,8 @@ import { useEffect, useState } from "react";
 import { useNavigate, useParams, useLocation } from "react-router-dom";
 import { getProducts } from "../services/productService";
 import StatusBadge from "../components/StatusBadge/StatusBadge";
+import './ProductDetails.css';
+import { ArrowLeft } from "lucide-react";
 
 function ProductsDetails() {
   const {id} =useParams();
@@ -29,33 +31,64 @@ function ProductsDetails() {
 
 
   if(loading){
-    return <p>Carregando produto... </p>
+    return (
+    <div className = "product-details-loading">
+      <p>Carregando produto... </p>
+    </div>
+  )
   }
   if (!product) {
   return (
-    <div>
+    <div className="product-details-not-found">
       <h2>Produto não encontrado</h2>
-      <button onClick={() => navigate( location.state?.from ||'/products')}>Voltar para produtos</button>
+      <button className="product-details-back"
+      onClick={() => navigate(location.state?.from ||'/products')}>Voltar para produtos</button>
     </div>
   )}
 
   return(
-    <div>
-      <button onClick={()=> navigate('/products')}>
+    <div className="product-details-page">
+      <button className="product-details-back"
+      onClick={()=> navigate(location.state?.from ||'/products')}>
         Voltar para produtos
       </button>
-
-      <h1>{product.name}</h1>
-      <StatusBadge
+    
+      <section className="product-details-header">
+        <div>
+          <span className="product-details-category">
+            {product.category}
+          </span>
+         <h1>{product.name}</h1>
+         <p>{product.description}</p>
+        </div>
+       <StatusBadge
         quantity={product.quantity}
         minStock={product.minStock}
-      />
-      <p>{product.description}</p>
-      <p>Categoria: {product.category}</p>
-      <p>Preço de custo: R$ {product.costPrice}</p>
-      <p>Preço de venda: R$ {product.salePrice}</p>
-      <p>Estoque: {product.quantity}</p>
-      <p>Estoque mínimo: {product.minStock}</p>
+        />
+      </section>
+      
+      <section className="product-details-card">
+        <h2>Informaões do produto</h2>
+
+        <div className="product-details-grid">
+          <div className="product-details-item">
+            <span>Preço de custo</span>
+            <strong>R$ {(product.costPrice).toFixed(2)}</strong>
+          </div>
+          <div className="product-details-item">
+            <span>Preço de venda</span>
+            <strong>R$ {(product.salePrice).toFixed(2)}</strong>
+          </div>
+          <div className="product-details-item">
+            <span>Estoque atual</span>
+            <strong>{product.quantity} unidades</strong>
+          </div>
+          <div className="product-details-item">
+            <span>Estoque mínimo</span>
+            <strong>{product.minStock} unidades</strong>
+          </div>
+        </div>
+      </section>
     </div>
   )
 }
