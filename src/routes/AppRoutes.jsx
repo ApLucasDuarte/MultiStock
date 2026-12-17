@@ -4,7 +4,7 @@ import Products from "../pages/Products";
 import ProductsDetails from "../pages/ProductDetails/ProductDetails";
 import Channels from "../pages/Channels";
 import Movements from "../pages/Movements";
-import NotFound from "../pages/NotFound";
+import NotFound from "../pages/NotFound/NotFound";
 import MainLayout from "../layouts/MainLayout";
 
 function AppRoutes (){

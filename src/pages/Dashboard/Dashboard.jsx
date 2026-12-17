@@ -9,11 +9,13 @@ import { getProducts } from "../../services/productService"
 import {getSales} from "../../services/saleService"
 import {getChannels} from "../../services/channelService"
 import Table from '../../components/Table/Table'
+import { useNavigate } from "react-router-dom"
 
 function Dashboard() {
   const [products, setProducts] = useState([]);
   const [sales, setSales] = useState([]);
   const [channels, setChannels] = useState([]);
+  const navigate = useNavigate();
 
   //Total de produtos
   const totalStock = products.reduce((total, item) => total+item.quantity, 0);
@@ -119,6 +121,10 @@ function Dashboard() {
         <Table
         columns={columns}
         data={lowStock}
+        onRowClick={(product)=> 
+          navigate(`/products/${product.id}`,
+            {state: {from: location.pathname}}
+          )}
         emptyMessage="Todos os produtos estão com estoque disponível!"
         />
       </section>
