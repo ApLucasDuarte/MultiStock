@@ -79,7 +79,9 @@ function Products() {
           navigate(`/products/${product.id}`,
             {state: {from: location.pathname}}
           )}
-        emptyMessage="Sem produtos cadastrados!"
+        emptyMessage={
+          search ? "Nenhum produto encontrado para essa pesquisa." :
+          "Sem produtos cadastrados!"}
         />
       )}
       </section>
