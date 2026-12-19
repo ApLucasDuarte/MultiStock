@@ -92,7 +92,6 @@ src/
 ├── pages/
 ├── routes/
 ├── services/
-├── hooks/
 ├── styles/
 ├── App.jsx
 └── main.jsx
