@@ -72,13 +72,13 @@ function Movements() {
   })
 
   return (
-    <div>
+    <div className="dashboard">
       <PageHeader
         title = "Movimentações de estoque"
         description ="Histórico de entradas, saídas e ajustes"
       />
 
-      <section>
+      <section className="dashboard-cards" >
       <SearchBar
       placeholder="Buscar produtos..."
       value= {search}
@@ -107,7 +107,9 @@ function Movements() {
          ) : ( <Table
           columns={columns}
           data={filteredRows}
-          emptyMessage ="Nenhuma movimentação registrada."
+          emptyMessage ={movements.length === 0 
+            ? "Nenhuma movimentação registrada."
+          :"Nenhuma movimentação encontrada para os filtros selecionados."}
         />
         )}
       </section>

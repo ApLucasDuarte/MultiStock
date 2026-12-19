@@ -50,7 +50,7 @@ function Products() {
   ]
 
   return (
-    <div>
+    <div >
       <PageHeader
       title="Produtos"
       description="Gerencie seu catálogo de produtos"

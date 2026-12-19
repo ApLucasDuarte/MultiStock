@@ -13,6 +13,7 @@ function ProductsDetails() {
   const [channels, setChannels] = useState([]);
   const[loading, setLoading] = useState(true);
   const location = useLocation();
+  const [error, setError] = useState(false);
 
   useEffect(() => {
     async function loadProduct() {
@@ -27,7 +28,8 @@ function ProductsDetails() {
         setProduct(selectedProduct || null)
         setChannels(channelsData)
       } catch (error) {
-        console.error('Erro ao carregar produto:', error)
+        console.error('Erro ao carregar produto:', error);
+        setError(true);
       } finally {
         setLoading(false)
       }
@@ -52,6 +54,21 @@ function ProductsDetails() {
     </div>
   )
   }
+
+  if(error){
+    return(
+      <div className="product-details-not-found">
+        <h2>Erro ao carregar produto</h2>
+        <p>Não foi possível carregar as informações. Tente novamente.</p>
+        <button className="product-details-back"
+        onClick={() => navigate('/products')}
+        >
+          <ArrowLeft size={14}/>Voltar para produtos
+        </button>
+      </div>
+    );
+  }
+
   if (!product) {
   return (
     <div className="product-details-not-found">

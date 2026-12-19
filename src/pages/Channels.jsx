@@ -71,7 +71,7 @@ function Channels() {
   }))
 
   return (
-    <div>
+    <div className="dashboard">
       <PageHeader
       title ="Canais de venda"
       description="Seus canais de venda"

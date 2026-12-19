@@ -9,13 +9,14 @@ import { getProducts } from "../../services/productService"
 import {getSales} from "../../services/saleService"
 import {getChannels} from "../../services/channelService"
 import Table from '../../components/Table/Table'
-import { useNavigate } from "react-router-dom"
+import { useNavigate, useLocation } from "react-router-dom"
 
 function Dashboard() {
   const [products, setProducts] = useState([]);
   const [sales, setSales] = useState([]);
   const [channels, setChannels] = useState([]);
   const navigate = useNavigate();
+  const location = useLocation();
 
   //Total de produtos
   const totalStock = products.reduce((total, item) => total+item.quantity, 0);
