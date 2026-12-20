@@ -51,8 +51,16 @@ A aplicação também possui uma rota `*`, responsável por direcionar URLs não
 
 ### Pré-requisitos
 
-- Node.js instalado.
-- npm instalado.
+Antes de executar o projeto, certifique-se de ter instalado:
+
+- Node.js: versão 22.12.0 ou superior.
+- npm: gerenciador de pacotes do Node.js (instalado junto com o Node.js).
+
+Para verificar as versões instaladas, execute:
+
+```bash
+node -v
+npm -v
 
 ### Instalação
 
