@@ -4,7 +4,7 @@ import './Navbar.css'
 import { useState } from "react"
 
 const menuItems =[
-    {title: 'Dashboroad', path: '/', icon: LayoutDashboard, end: true},
+    {title: 'Dashboard', path: '/', icon: LayoutDashboard, end: true},
     {title: 'Produtos', path: '/products', icon: Package},
     {title: 'Canais de Vendas', path: '/channels', icon: Store},
     {title: 'Movimentações', path: '/movements', icon: ArrowLeftRight},
